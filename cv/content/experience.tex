@@ -11,17 +11,35 @@
 
 %---------------------------------------------------------
   \cventry
-    {Site Reliability Engineer} % Job title
-    {Payfit} % Organization
+    {Staff SRE (Mar. 2026 - present) · Senior SRE (Apr. 2025 - Mar. 2026)} % Job title
+    {Prose} % Organization
     {Paris, France} % Location
-    {Mar. 2022 - PRESENT} % Date(s)
+    {Apr. 2025 - PRESENT} % Date(s)
     {
       \begin{cvitems} % Description(s) of tasks/responsibilities
-        \item {Supporting developers with their use of the internal platform and related tools like Terraform, Kubernetes or Datadog.}
-        \item {Observability evangelism by writting internal guidelines and pushing industry best-practices.}
-        \item {Terraform evangelism by co-authering internal guidelines, pushing industry best-practices and mentor engineers.}
-        \item {Heavily contributed to taking under control our Datadog usages by using a FinOps approach and better negotiate our contract. Resulting in a 30\% cost reduction in two years.}
-        \item {Deployed a Vector aggregator cluster to further optimise costs by cutting down on AWS egress and Datadog ingress fees.}
+        \item {Technical lead for reliability and infrastructure, owning SRE direction and delivery across the whole engineering department (\todo{N engineers}).}
+        \item {Defined a 3-year roadmap across Platform Engineering (GitOps, IaC refactoring), Developer Experience (CI, self-service, local development stack) and Observability (SLOs, incident management); \todo{outcome}.}
+        \item {Led the infrastructure side of our PCI-DSS Level 2 certification, obtained \todo{date}: architecture, Cloud security and compliance guidance.}
+        \item {Led the Cloudflare onboarding as a code-driven GitOps stack: moved about 20 domains (out of 60) from founder-owned registrars to organization ownership with zero downtime, and replaced a home-made regional nginx CDN for faster asset delivery across the US (\todo{latency gain}).}
+        \item {Led the GitLab to GitHub migration: Enterprise and Organization management as code (Terragrunt, Scalr), CI migration of our 3 biggest services, self-hosted ARC runners and BuildKit remote builders cutting build times by 10x.}
+        \item {Designed an in-house AI platform for all business teams, CEO included, meeting our security and compliance requirements (\todo{adoption}).}
+        \item {As Senior SRE, led the Datadog adoption from negotiations to production (APM, RUM on about a dozen services) and designed the infrastructure overhaul: Argo suite for GitOps, OpenTofu with Scalr, Kubernetes fleet management with Config Connector and Sveltos (hub-spoke).}
+        \item {Hiring manager for a new SRE position: wrote the job description, triaged candidates with HR and co-led technical interviews with our VP of Technology.}
+      \end{cvitems}
+    }
+
+%---------------------------------------------------------
+  \cventry
+    {Site Reliability Engineer} % Job title
+    {PayFit} % Organization
+    {Paris, France} % Location
+    {Mar. 2022 - Mar. 2025} % Date(s)
+    {
+      \begin{cvitems} % Description(s) of tasks/responsibilities
+        \item {Evolved the platform's infrastructure-as-code (Terraform modules, GitOps repositories) and supported developers on Terraform, Kubernetes and Datadog.}
+        \item {Co-authored the internal Terraform best practices guide, ran initiation workshops and performed on-demand observability audits.}
+        \item {Managed the observability platform as code: Okta-driven onboarding and RBAC, AWS accounts integration, forwarders and log exclusion rules.}
+        \item {Cut observability costs by 30\% in two years (metrics cardinality, log indexation strategy, EKS right-sizing, FinOps reporting for renewals), and ingestion costs by up to 50\% by moving the pipeline in-house on Vector.}
       \end{cvitems}
     }
 
@@ -33,43 +51,15 @@
     {Sep. 2019 - Oct. 2021} % Date(s)
     {
       \begin{cvitems} % Description(s) of tasks/responsibilities
-        \item {Operational support to engineers, ranging from cloud design architecture to performance debugging and CI/CD maintenance.}
-        \item {Terraform and Terragrunt evangelism by writing internal guidelines.}
-        \item {Refactored our main infrastructure-as-code mono-repo to leverage Terragrunt in order to reduce code duplication by more than 50\% and make maintenance easier.}
-        \item {Developed a RabbitMQ audit log daemon to monitor applications interactions across topics and queues as we required insights as to how services were producing or consumming events in order to prevent incidents.}
+        \item {Ran and evolved an AWS platform (immutable EC2 with Packer, EKS with Helm, Consul, Vault) and took part in incident management.}
+        \item {Pushed Terraform best practices and refactored our main IaC mono-repo with Terragrunt, reducing code duplication by more than 50\%.}
+        \item {Developed a RabbitMQ audit log daemon in Go, preventing incidents by flagging services consuming others' queues, inadvertently or willingly.}
       \end{cvitems}
     }
-
-%---------------------------------------------------------
-  \cventry
-    {DevOps Engineer} % Job title
-    {Ogury} % Organization
-    {Paris, France} % Location
-    {Feb. 2018 - Mar. 2019} % Date(s)
-    {
-      \begin{cvitems} % Description(s) of tasks/responsibilities
-        \item {Operational support to engineers to help them with Cloud or CI/CD usages.}
-        \item {Infrastructure automation with Cloudformation and Chef.}
-        \item {Developed several scripts in Bash and Python to automate repetitive tasks like creating and restoring backups.}
-        \item {Developed a CLI to backup and restore AWS Cognito Identity Pools.}
-        \item {Wrote an extensive cross-platform and cross-device CI/CD pipeline for Jenkins, using Groovy.}
-      \end{cvitems}
-    }
-
-%---------------------------------------------------------
-  \cventry
-    {Cloud \& Automation Consultant} % Job title
-    {D2SI} % Organization
-    {Paris, France} % Location
-    {Oct. 2016 - Feb. 2018} % Date(s)
-    {
-      \begin{cvitems} % Description(s) of tasks/responsibilities
-        \item {Operationnal support to engineers, ranging from building OCI images, local development stacks or CI/CD workflows.}
-        \item {Infrastructure automation with Terraform, Packer, Bash, Ansible and Python for fast, safe and reproducible artifacts.}
-        \item {Mentored a Master 2 student for 6 months. Working with him on data persistency on Kubernetes clusters, evaluating and benchmarking solutions in various scenarios and writing internal documentations.}
-      \end{cvitems}
-    }
-
 
 %---------------------------------------------------------
 \end{cventries}
+
+\vspace{-1mm}
+\noindent{\small\textit{Also: SRE at Aircall (2021 - 2022). Previously (2014 - 2019): DevOps Engineer at Ogury and Gabsee, Cloud \& Automation Consultant at D2SI, Cloud Engineer at LINAGORA, R\&D Developer at Thales.}}\par
+\vspace{2mm}
